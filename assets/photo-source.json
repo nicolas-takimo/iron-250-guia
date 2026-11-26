@@ -1,0 +1,53 @@
+{
+  "model": "Shineray Iron 250 / IRON 250 EFI",
+  "provider": "Shineray do Brasil",
+  "retrievedAt": "2026-11-26",
+  "suggestedCredit": "Fotos: Shineray do Brasil",
+  "context": "Fotografias de divulgação publicadas no site oficial do fabricante. Uso em projeto comunitário independente; a origem pública não equivale a licença aberta.",
+  "modelVerification": {
+    "productPage": "https://www.shineray.com.br/produto/iron/",
+    "officialLaunchPage": "https://www.shineray.com.br/shineray-iron-250-2025-oficialmente-lancada-por-r-21-990/",
+    "evidence": "A página de produto identifica a IRON com motor 249,60 cc e a publicação de lançamento identifica explicitamente o modelo Shineray Iron 250."
+  },
+  "images": [
+    {
+      "file": "iron-250-black.webp",
+      "description": "Vista de três quartos da Shineray Iron 250 preta, fotografia limpa com fundo cinza de estúdio; enquadramento original corta as extremidades",
+      "sourcePage": "https://www.shineray.com.br/produto/iron/",
+      "sourceImage": "https://www.shineray.com.br/wp-content/uploads/2025/01/Galeria-Iron-10-3.webp",
+      "width": 1920,
+      "height": 1080,
+      "format": "webp",
+      "alpha": false,
+      "processing": "Arquivo original da galeria oficial, sem alterações. Substitui o recorte transparente Cor-IRON-2.webp por defeitos visuais na origem.",
+      "bytes": 168032,
+      "sha256": "bc5f2a15e497fed8d9b64584a294dec96d03c0dc5164081137dedc737474e477"
+    },
+    {
+      "file": "iron-250-headlight.webp",
+      "description": "Detalhe do farol FULL LED da Shineray Iron 250 vermelha",
+      "sourcePage": "https://www.shineray.com.br/shineray-iron-250-2025-oficialmente-lancada-por-r-21-990/",
+      "sourceImage": "https://www.shineray.com.br/wp-content/uploads/2025/01/image.png",
+      "width": 1280,
+      "height": 960,
+      "format": "webp",
+      "alpha": false,
+      "processing": "Conversão PNG para WebP qualidade 90, dimensões preservadas; sem alterações de conteúdo.",
+      "bytes": 153686,
+      "sha256": "157244a9f41574c5b800e8e72f5a3183e11492f7aee50b0fa45b80391559a9c1"
+    },
+    {
+      "file": "iron-250-official-banner.webp",
+      "description": "Banner oficial com motocicleta Iron 250 branca inteira e texto incorporado",
+      "sourcePage": "https://www.shineray.com.br/produto/iron/",
+      "sourceImage": "https://www.shineray.com.br/wp-content/uploads/2025/01/Banner-Destaque-Iron-1.webp",
+      "width": 1920,
+      "height": 1080,
+      "format": "webp",
+      "alpha": true,
+      "processing": "Arquivo original, sem alterações.",
+      "bytes": 82464,
+      "sha256": "333f2d0721981c70d9aa50758eecb3d6fae9c0b043d9ca8d224d454a5e37fc83"
+    }
+  ]
+}

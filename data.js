@@ -237,14 +237,52 @@ window.IRON_DATA = {
       id: "cabo-embreagem",
       name: "Cabo de embreagem",
       category: "Cabos e comandos",
-      compatible: "Honda CBX 250 Twister",
+      compatible: "Honda Titan 2008 / Honda CBX 250 Twister",
       specs: [
-        "Anos: 2001 a 2008",
-        "Referências citadas: 2002, 2003, 2004, 2005, 2006 e 2007",
+        "Novo relato: Honda Titan, ano 2008; cilindrada não informada",
+        "Referência anterior: Honda CBX 250 Twister, anos 2001 a 2008",
       ],
-      notes: "Confira comprimento, terminais e curso antes da compra.",
+      notes:
+        "A atualização da comunidade indica o cabo de embreagem da Titan 2008 como compatível com a Iron 250. A referência anterior à CBX 250 Twister permanece registrada. Confira comprimento, terminais e curso antes da compra.",
       status: "reference",
       links: [],
+      sourceNote: "Atualização enviada pela comunidade em 16/12/2026.",
+    },
+    {
+      id: "cabo-acelerador-grua-sh145",
+      name: "Cabo de acelerador Grua Racing SH145",
+      category: "Cabos e comandos",
+      compatible: "Cabo específico para Shineray Iron 250",
+      specs: [
+        "Marca da embalagem: Grua Racing",
+        "Código da etiqueta: SH145",
+        "Referência N.Orig. da etiqueta: X250IRF25C071NN",
+        "Preço compartilhado: R$ 54,95",
+      ],
+      notes:
+        "Cabo instalado e funcionando normalmente, conforme relato enviado. O proprietário informou não ter encontrado cabo equivalente de outra motocicleta e indicou este modelo específico para a Iron 250. O valor foi compartilhado na mensagem e pode mudar. As fotos mostram a embalagem e a etiqueta da peça utilizada.",
+      status: "reference",
+      links: [
+        {
+          label: "Ver cabo de acelerador na Shopee",
+          url: "https://br.shp.ee/PLuphqne",
+        },
+      ],
+      image: "assets/cabo-acelerador-grua-sh145.webp",
+      images: [
+        {
+          src: "assets/cabo-acelerador-grua-sh145.webp",
+          alt: "Embalagem do cabo de acelerador Grua Racing SH145 utilizado na Iron 250",
+          caption: "Embalagem da peça instalada, enviada pela comunidade.",
+        },
+        {
+          src: "assets/cabo-acelerador-grua-etiqueta.webp",
+          alt: "Detalhe da etiqueta Grua SH145, com aplicação Shineray Iron 250 e referência X250IRF25C071NN",
+          caption:
+            "Detalhe da etiqueta com o código SH145 e a referência da peça.",
+        },
+      ],
+      sourceNote: "Atualização enviada pela comunidade em 16/12/2026.",
     },
     {
       id: "burrinho-freio-dianteiro",
@@ -267,6 +305,48 @@ window.IRON_DATA = {
         "O relato informa adaptação no conector para o encaixe. Compatibilidade elétrica e funcionamento do ABS precisam ser avaliados por mecânico qualificado.",
       status: "adaptation",
       links: [],
+    },
+    {
+      id: "sensor-abs-dianteiro-lifan-600027",
+      name: "Sensor de ABS dianteiro Lifan 600027",
+      category: "Sensores",
+      compatible: "Lifan K19 Pro — sensor dianteiro 600027",
+      specs: [
+        "Código dianteiro: 600027",
+        "Modelo traduzido da etiqueta: K19 Pro LP150-14P",
+        "Modelo citado no anúncio: K19 Pro LF150-14P",
+        "Data informada na etiqueta: 06/04/2026",
+      ],
+      notes:
+        "A comunidade relatou em 15/12/2026 que o sensor de velocidade/ABS encaixou e funcionou normalmente na Iron 250. A tradução da etiqueta identifica a referência 600027 como sensor de ABS da roda dianteira da Lifan K19 Pro. O anúncio reúne as opções dianteira e traseira; selecione a posição e o código corretos. A tradução da etiqueta foi fornecida em texto, sem foto correspondente nesta atualização.",
+      status: "reference",
+      links: [
+        {
+          label: "Ver sensores Lifan K19 Pro no AliExpress",
+          url: "https://a.aliexpress.com/_m0PBgBZ",
+        },
+      ],
+      sourceNote: "Atualização enviada pela comunidade em 16/12/2026.",
+    },
+    {
+      id: "sensor-abs-traseiro-lifan-600022",
+      name: "Sensor de ABS traseiro Lifan 600022",
+      category: "Sensores",
+      compatible: "Lifan K19 Pro LF150-14P — referência traseira do anúncio",
+      specs: [
+        "Código traseiro: 600022",
+        "Anúncio compartilhado com opção dianteira 600027",
+      ],
+      notes:
+        "Referência traseira incluída no anúncio enviado junto ao relato de funcionamento de sensor de velocidade/ABS. A mensagem não discrimina um teste separado da peça traseira 600022; sua aplicação individual permanece a confirmar. A opção anterior com sensor Yamaha NMAX e adaptação do conector continua no catálogo em uma entrada própria.",
+      status: "unconfirmed",
+      links: [
+        {
+          label: "Ver opção traseira 600022 no AliExpress",
+          url: "https://a.aliexpress.com/_m0PBgBZ",
+        },
+      ],
+      sourceNote: "Atualização enviada pela comunidade em 16/12/2026.",
     },
     {
       id: "interruptor-embreagem",
@@ -427,6 +507,69 @@ window.IRON_DATA = {
         },
       ],
     },
+    {
+      id: "seta-led-bullet-custom",
+      name: "Seta LED Bullet para customização",
+      category: "Customização",
+      compatible: "Kit universal Bullet / Bobber / Café Racer",
+      specs: [
+        "Seta de LED com corpo metálico e grelha",
+        "Fixação por rosca; medida não informada",
+        "Faixa de preço compartilhada: R$ 36,99 a R$ 65,98",
+      ],
+      notes:
+        "Sugestão de customização enviada pela comunidade. O anúncio descreve kit universal com fixação por rosca, sem medida de rosca ou especificações elétricas no material recebido. Instalação na Iron 250 não foi relatada nesta atualização. Confira a variação do kit, a fixação e o funcionamento elétrico antes da compra. Os valores compartilhados podem mudar.",
+      status: "unconfirmed",
+      links: [
+        {
+          label: "Ver setas LED Bullet na Shopee",
+          url: "https://br.shp.ee/mS6Kzvwf",
+        },
+      ],
+      sourceNote: "Atualização enviada pela comunidade em 16/12/2026.",
+    },
+    {
+      id: "pneu-traseiro-pirelli-city-demon",
+      name: "Pneu traseiro Pirelli City Demon",
+      category: "Pneus",
+      compatible: "Pirelli City Demon 130/90-15",
+      specs: [
+        "Posição: traseira",
+        "Medida do anúncio: 130/90-15",
+        "Anúncio cita Dafra Horizon 150/250 e Kansas 150",
+        "Preço compartilhado: R$ 760,53",
+      ],
+      notes:
+        "Referência de compra enviada para a comunidade Iron 250. A mensagem não informa instalação ou teste na Iron; o anúncio menciona outros modelos de motocicleta. Confira medida prevista para sua moto, aro, espaço disponível, tipo de montagem e índices de carga e velocidade. O preço é o informado na mensagem, sem confirmação de valor atual.",
+      status: "unconfirmed",
+      links: [
+        {
+          label: "Ver pneu City Demon na Shopee",
+          url: "https://br.shp.ee/tegPf7pz",
+        },
+      ],
+      sourceNote: "Atualização enviada pela comunidade em 16/12/2026.",
+    },
+    {
+      id: "reservatorio-fluido-radiador",
+      name: "Reservatório do fluido do radiador",
+      category: "Arrefecimento",
+      compatible: "Peça anunciada para Shineray Iron 250",
+      specs: [
+        "Reservatório do fluido de arrefecimento",
+        "Preço compartilhado: R$ 100,00",
+      ],
+      notes:
+        "Anúncio específico para a Iron 250 compartilhado pela comunidade. Não foi enviado relato de instalação desta peça. Confira formato, pontos de fixação, conexões e aplicação com o reservatório original. O valor de R$ 100,00 é o informado na mensagem e pode mudar.",
+      status: "unconfirmed",
+      links: [
+        {
+          label: "Ver reservatório no Mercado Livre",
+          url: "https://www.mercadolivre.com.br/reservatorio-do-fluido-do-radiador-para-motocicleta-shineray-iron-250/up/MLBU5656630945?pdp_filters=item_id%3AMLB7889176674",
+        },
+      ],
+      sourceNote: "Atualização enviada pela comunidade em 16/12/2026.",
+    },
   ],
   workshops: [
     {
@@ -538,6 +681,20 @@ window.IRON_DATA = {
       description:
         "A fonte cita unidades ou pontos de atendimento nesses três bairros, sem endereços completos. Confirme qual unidade atende antes de se deslocar.",
       recommendedBy: "Alex Kapuleto",
+    },
+    {
+      id: "alinhamentos-jeff-motos-sp",
+      name: "Alinhamentos Jeff Motos",
+      city: "São Paulo",
+      state: "SP",
+      address:
+        "R. João Vieira Prioste, 795 — Vila Carrão, São Paulo — SP, CEP 03912-210",
+      description:
+        "Oficina indicada pela comunidade para solda de quadro da Iron 250. O nome e o endereço correspondem ao local do link enviado; o serviço específico foi indicado no relato. Consulte diretamente a oficina sobre avaliação e atendimento.",
+      recommendedBy: "Comunidade Iron 250",
+      mapUrl:
+        "https://www.google.com/maps/search/?api=1&query=alinhamentos%20jeff%20motos&query_place_id=ChIJmboK-ntdzpQRUk8e6Jl0VuQ",
+      sourceUrl: "https://share.google/tdVNBHZPjSf5OK6py",
     },
   ],
 };

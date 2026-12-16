@@ -2388,3 +2388,19 @@ h2 {
     animation: none !important;
   }
 }
+
+.dialog-photo {
+  margin: 20px 0;
+}
+.dialog-photo .dialog-image {
+  margin: 0;
+}
+.dialog-photo figcaption {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.dialog-photo a {
+  display: block;
+}

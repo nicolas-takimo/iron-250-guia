@@ -65,6 +65,9 @@
     Conservação: "shield",
     Fornecedor: "box",
     Tanque: "tank",
+    Customização: "box",
+    Pneus: "bearing",
+    Arrefecimento: "tank",
   };
   const statuses = {
     reference: { label: "Referência", icon: "info" },
@@ -222,8 +225,23 @@
     if (!part) return;
     const status = statuses[part.status];
     dialogPartId = part.id;
+    const referenceWarning =
+      part.status === "unconfirmed"
+        ? "Referência compartilhada pela comunidade, com informações de aplicação ainda a confirmar."
+        : "Compatibilidade relatada por proprietários, sem verificação técnica independente.";
+    const photos =
+      part.images ||
+      (part.image
+        ? [{ src: part.image, alt: `Foto de referência de ${part.name}` }]
+        : []);
+    const photoMarkup = photos
+      .map(
+        (photo) =>
+          `<figure class="dialog-photo"><a href="${esc(photo.src)}" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto: ${esc(photo.alt)}"><img class="dialog-image" src="${esc(photo.src)}" alt="${esc(photo.alt)}"></a>${photo.caption ? `<figcaption>${esc(photo.caption)}</figcaption>` : ""}</figure>`,
+      )
+      .join("");
     $("#dialog-content").innerHTML =
-      `<div class="dialog-heading-row"><span class="dialog-category">${esc(part.category)}</span>${saveButton(part)}</div><h2 id="dialog-title">${esc(part.name)}</h2><p class="status status-${part.status}">${icon(status.icon)}${status.label} da comunidade</p><div class="dialog-model"><small>PEÇA / MODELO DE REFERÊNCIA</small>${esc(part.compatible)}</div>${part.specs.length ? `<ul class="dialog-specs">${part.specs.map((spec) => `<li>${esc(spec)}</li>`).join("")}</ul>` : ""}<p class="dialog-notes">${esc(part.notes)}</p>${part.image ? `<img class="dialog-image" src="${esc(part.image)}" alt="Foto de referência de ${esc(part.name)} presente na fonte original">` : ""}<p class="dialog-warning">${part.status === "adaptation" ? "Esta indicação envolve adaptação. " : ""}Compatibilidade relatada por proprietários, sem verificação técnica independente. Confirme medidas, ano/modelo e encaixe com um profissional antes da compra e instalação.</p>${part.links.length ? `<div class="dialog-links">${part.links.map((link) => `<a class="button button-outline" href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)} ${icon("external")}</a>`).join("")}</div>` : '<p class="dialog-no-link">A fonte não forneceu um link específico para esta referência.</p>'}<a href="${esc(data.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="dialog-source">Consultar a fonte original ${icon("external")}</a>`;
+      `<div class="dialog-heading-row"><span class="dialog-category">${esc(part.category)}</span>${saveButton(part)}</div><h2 id="dialog-title">${esc(part.name)}</h2><p class="status status-${part.status}">${icon(status.icon)}${status.label} da comunidade</p><div class="dialog-model"><small>PEÇA / MODELO DE REFERÊNCIA</small>${esc(part.compatible)}</div>${part.specs.length ? `<ul class="dialog-specs">${part.specs.map((spec) => `<li>${esc(spec)}</li>`).join("")}</ul>` : ""}<p class="dialog-notes">${esc(part.notes)}</p>${photoMarkup}<p class="dialog-warning">${part.status === "adaptation" ? "Esta indicação envolve adaptação. " : ""}${esc(referenceWarning)} Confirme medidas, ano/modelo e encaixe com um profissional antes da compra e instalação.</p>${part.links.length ? `<div class="dialog-links">${part.links.map((link) => `<a class="button button-outline" href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)} ${icon("external")}</a>`).join("")}</div>` : '<p class="dialog-no-link">A fonte não forneceu um link específico para esta referência.</p>'}${part.sourceNote ? `<p class="dialog-source">${esc(part.sourceNote)}</p>` : `<a href="${esc(data.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="dialog-source">Consultar a fonte original ${icon("external")}</a>`}`;
     if (part.detailPage) {
       const articleLink = document.createElement("a");
       articleLink.className = "button button-primary relation-detail-link";
@@ -350,7 +368,7 @@
             .filter(Boolean)
             .join(", "),
         );
-        return `<article class="workshop-card"><div class="workshop-top"><span class="workshop-location">${icon("pin")}${esc(shop.city)}</span><span class="state-tag">${esc(shop.state)}</span></div><h3>${esc(shop.name)}</h3>${shop.description ? `<p class="workshop-description">${esc(shop.description)}</p>` : ""}<p class="workshop-address">${esc(shop.address)}</p>${shop.recommendedBy ? `<p class="workshop-recommender">Indicação de <strong>${esc(shop.recommendedBy)}</strong></p>` : ""}<a href="${esc(mapUrl.href)}" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="Pesquisar ${esc(shop.name)} no mapa">${icon("pin")} Pesquisar no mapa</a></article>`;
+        return `<article class="workshop-card"><div class="workshop-top"><span class="workshop-location">${icon("pin")}${esc(shop.city)}</span><span class="state-tag">${esc(shop.state)}</span></div><h3>${esc(shop.name)}</h3>${shop.description ? `<p class="workshop-description">${esc(shop.description)}</p>` : ""}<p class="workshop-address">${esc(shop.address)}</p>${shop.recommendedBy ? `<p class="workshop-recommender">Indicação de <strong>${esc(shop.recommendedBy)}</strong></p>` : ""}<a href="${esc(shop.mapUrl || mapUrl.href)}" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="Pesquisar ${esc(shop.name)} no mapa">${icon("pin")} Pesquisar no mapa</a></article>`;
       })
       .join("");
   }

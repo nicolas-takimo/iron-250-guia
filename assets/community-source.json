@@ -11,5 +11,27 @@
     "relation-sprocket.webp": "Coroa utilizada, segundo legenda da subpágina.",
     "relation-chain.webp": "Corrente utilizada, segundo legenda da subpágina."
   },
-  "processing": "Conversão para WebP qualidade85. Conteúdo e dimensões preservados. Fotos pertencem aos respectivos titulares; referência comunitária, sem validação técnica."
+  "processing": "Conversão para WebP qualidade85. Conteúdo e dimensões preservados. Fotos pertencem aos respectivos titulares; referência comunitária, sem validação técnica.",
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "source": "Relatos, anúncios e duas fotos enviados pelo responsável pelo site nesta conversa.",
+      "updated": ["cabo-embreagem"],
+      "added": [
+        "cabo-acelerador-grua-sh145",
+        "sensor-abs-dianteiro-lifan-600027",
+        "sensor-abs-traseiro-lifan-600022",
+        "seta-led-bullet-custom",
+        "pneu-traseiro-pirelli-city-demon",
+        "reservatorio-fluido-radiador"
+      ],
+      "workshop": "alinhamentos-jeff-motos-sp",
+      "images": {
+        "cabo-acelerador-grua-sh145.webp": "Foto completa da embalagem Grua Racing enviada pelo usuário.",
+        "cabo-acelerador-grua-etiqueta.webp": "Foto do detalhe da etiqueta SH145 enviada pelo usuário."
+      },
+      "processing": "Fotos convertidas para WebP qualidade86; conteúdo e dimensões preservados.",
+      "notes": "Valores reproduzidos das mensagens, sem cotação atual. Nenhum telefone pessoal do chat de origem foi publicado."
+    }
+  ]
 }

@@ -25,6 +25,7 @@ Atualizações publicadas na branch `main` são disponibilizadas pelo GitHub Pag
 ## Fontes
 
 - [Lista original no Notion](https://ultra-sink-e16.notion.site/IRON-250-3b4319bae2f58012b55dfe61901ef5bd), acessada em 26/11/2026, e texto fornecido pelo usuário.
+- Atualização de 16/12/2026: relatos, anúncios e duas fotos do cabo de acelerador enviados pelo responsável pelo site. Inclui indicação de solda de quadro da Alinhamentos Jeff Motos. Os valores são os compartilhados nas mensagens.
 - [Página oficial da Iron](https://www.shineray.com.br/produto/iron/) para fotografias; procedência em `assets/photo-source.json`. As fotos da fabricante e as fotos de referência da comunidade pertencem aos respectivos titulares; não há vínculo oficial com a marca.
 - Fonte Barlow Condensed, distribuída sob SIL Open Font License; licença em `assets/Barlow-OFL.txt`.
 
